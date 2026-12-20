@@ -38,12 +38,12 @@
 <div align="center">
 <table>
 <tr>
-<td><a href="https://github.com/srijonighosh04/pharmacopoeia"><img src="assets/card-pharmacopoeia.svg" alt="Pharmacopoeia" width="440"/></a><br><sub><b>Pharmacopoeia</b>: an agentic pharmacist that audits a whole medication list for cumulative polypharmacy risk, not just pairwise interactions.</sub></td>
-<td><a href="https://github.com/srijonighosh04/ai-memory-detective"><img src="assets/card-memory-detective.svg" alt="Memory Detective" width="440"/></a><br><sub><b>Memory Detective</b>: turns any Git repo into a searchable knowledge base that explains why code changed, not just what.</sub></td>
+<td width="50%" valign="top"><a href="https://github.com/srijonighosh04/pharmacopoeia"><img src="assets/card-pharmacopoeia.svg" alt="Pharmacopoeia" width="100%"/></a><br><sub><b>Pharmacopoeia</b>: an agentic pharmacist that audits a whole medication list for cumulative polypharmacy risk, not just pairwise interactions.</sub></td>
+<td width="50%" valign="top"><a href="https://github.com/srijonighosh04/ai-memory-detective"><img src="assets/card-memory-detective.svg" alt="Memory Detective" width="100%"/></a><br><sub><b>Memory Detective</b>: turns any Git repo into a searchable knowledge base that explains why code changed, not just what.</sub></td>
 </tr>
 <tr>
-<td><a href="https://github.com/srijonighosh04/onchain-forensics-agent"><img src="assets/card-onchain-forensics.svg" alt="On-Chain Forensics Agent" width="440"/></a><br><sub><b>On-Chain Forensics Agent</b>: a ReAct agent that traces wallets, flags laundering patterns and writes compliance reports.</sub></td>
-<td><a href="https://github.com/srijonighosh04/Medleak-Hunter"><img src="assets/card-medleak-hunter.svg" alt="MedLeak Hunter" width="440"/></a><br><sub><b>MedLeak Hunter</b>: detects healthcare data exposure and insider threats.</sub></td>
+<td width="50%" valign="top"><a href="https://github.com/srijonighosh04/onchain-forensics-agent"><img src="assets/card-onchain-forensics.svg" alt="On-Chain Forensics Agent" width="100%"/></a><br><sub><b>On-Chain Forensics Agent</b>: a ReAct agent that traces wallets, flags laundering patterns and writes compliance reports.</sub></td>
+<td width="50%" valign="top"><a href="https://github.com/srijonighosh04/Medleak-Hunter"><img src="assets/card-medleak-hunter.svg" alt="MedLeak Hunter" width="100%"/></a><br><sub><b>MedLeak Hunter</b>: detects healthcare data exposure and insider threats.</sub></td>
 </tr>
 </table>
 </div>
